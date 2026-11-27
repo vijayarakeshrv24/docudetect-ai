@@ -1,0 +1,71 @@
+﻿case_id,category,question,status,answer,should_abstain,abstained,abstention_correct,expected_fact_coverage,grounding_score,citation_coverage,grounding_status,context_tokens,latency_ms,manual_correctness,manual_notes,error
+EVAL_001,single_document,Which database is used in the Student Project Evaluation Hub?,success,"- The Student Project Evaluation Hub uses **MongoDB** as its database to store users, projects, questions, test cases, results, and assessment data[Source 11][Source 13]",False,False,True,1,1.0,1.0,grounded,3736,11764.39,pending,,
+EVAL_002,single_document,Which technology is used to execute student projects in isolated containers?,success,- Docker is used to execute student projects in isolated containers[Source 5][Source 11],False,False,True,1,1.0,1.0,grounded,3559,17098.47,pending,,
+EVAL_003,single_document,Which database is used in the Agentic Customer Care Service and what information does it store?,success,"- The Agentic Customer Care Service uses **Airtable** as its database layer【15†L1-L3】.  
+- Airtable stores **user queries**【15†L1-L3】.  
+- Airtable stores **chat history**【15†L1-L3】.  
+- Airtable stores **call logs**【15†L1-L3】.  
+- Airtable stores **analytics data**【15†L1-L3】.  
+- Airtable stores **user profiles containing authentication information and user details**【19†L1-L4】.  
+- Airtable stores **session histories**【19†L1-L4】.  
+- Airtable stores **AI‑generated responses**【18†L1-L4】.",False,False,True,0.75,0.0,0.0,not_verified,3041,8765.59,pending,,
+EVAL_004,single_document,Which API handles voice calls and telephony integration in the Agentic Customer Care Service?,success,- The **Twilio API** handles voice calls and telephony integration in the Agentic Customer Care Service[Source 13].,False,False,True,1,0.0,1.0,not_verified,2798,20500.72,pending,,
+EVAL_005,single_document,Which low-code development platform is used in the STET Web Portal?,success,- The STET Web Portal is built using the **Pega low‑code development platform**[Source 8].,False,False,True,1,0.0,1.0,not_verified,2916,9152.73,pending,,
+EVAL_006,complex_explanation,Explain the six modules of the proposed Student Project Evaluation Hub.,success,"### User Authentication and Project Upload Module
+- Provides the entry point to the platform where users log in with credentials and receive role‑based access. [Source 10]  
+- After login, a student selects an assessment and uploads the project as a ZIP file. [Source 10]  
+- The module validates file type and size, rejects unsupported uploads, and extracts the archive while filtering unnecessary files. [Source 10]  
+- Stores a submission record containing the retained source files and an “uploaded” status. [Source 10]  
+
+### Source Code Analysis and AI Question Generation Module
+- Analyzes the extracted source files to identify project structure, programming languages, functions, routes, and features. [Source 11]  
+- Produces a compact description of the project and selects source excerpts for prompting. [Source 12]  
+- Sends the prompt to the Groq API, which returns project‑specific viva questions in a structured format. [Source 12]  
+- Validates the structured response and stores the generated questions against the submission. [Source 13]  
+
+### Answer Evaluation Module
+- Receives student answers to the generated questions through the interface. [Source 13]  
+- Compares each answer with information extracted from the project to produce a structured assessment result per question. [Source 13]  
+- Provides evaluators with evidence of how well the answer corresponds to the implementation; final judgement remains with the evaluator. [Source 13]  
+
+### Automated Code Execution Module
+- Detects the runtime environment of a project by examining its files (e.g., package manifest for Node.js, requirements for Python). [Source 13]  
+- Executes supported projects inside isolated Docker containers. [Source 13]  
+- Captures compilation errors, runtime errors, timeouts, and incorrect outputs for later review. [Source 13]  
+
+### Plagiarism Detection and Test Case Generation Module
+- Detects code similarity between submissions using JPlag. [Source 17]  
+- Generates functional test cases derived from the real source files, specific to the submitted project. [Source 17]  
+- Stores plagiarism analysis results and generated test cases for the evaluator. [Source 9]  
+
+### Result Management and Reporting Module
+- Stores all assessment data (submission details, execution results, plagiarism analysis, generated questions, student responses, test cases) in MongoDB. [Source 14]  
+- Presents a consolidated evaluation summary on the interface, allowing evaluators to view and compare submissions consistently. [Source 15]",False,False,True,1,0.5263,1.0,partially_grounded,4396,89816.12,pending,,
+EVAL_007,complex_explanation,"Explain the role of Groq API, Docker and JPlag in the Student Project Evaluation Hub.",success,"### Groq API
+- Generates project‑specific viva questions from the uploaded source code [Source 9].  
+- Generates functional test cases based on the source code [Source 9].  
+- Is accessed only by the backend so that its credentials are never exposed to the browser [Source 8].
+
+### Docker
+- Executes supported student projects inside isolated containers [Source 10].  
+- Detects the runtime of a project and drives the containerised execution [Source 8].  
+- Identifies compilation errors, runtime errors, timeouts, and incorrect outputs during execution [Source 5].
+
+### JPlag
+- Performs code similarity detection to find potential plagiarism between submissions [Source 10].  
+- Is invoked by the Plagiarism Service over all submissions of an assessment [Source 8].",False,False,True,0,0.5,1.0,partially_grounded,2898,26895.76,pending,,
+EVAL_008,multi_document,Compare the databases used in the Student Project Evaluation Hub and the Agentic Customer Care Service.,success,"**Database Comparison**
+
+| Project | Database Used |
+|---|---|
+| AUTOMATED STUDENT PROJECT EVALUATION HUB WITH PLAGIARISM DETECTION AND AUTOMATED CODE EXECUTION CHECKERS | MongoDB[Source 19] |
+| Agentic Customer Care Service | Not specified in the retrieved documentation. |",False,False,True,0,0.0,1.0,not_verified,3956,11597.6,pending,,
+EVAL_009,multi_document,Compare the technology stacks of all three projects.,success,"**Technology Stack Comparison**
+
+| Project (Document) | Frontend | Backend | Database | AI / ML | Communication | Deployment | Other / Tools |
+|--------------------|----------|---------|----------|---------|----------------|------------|----------------|
+| Mini Project Report anish.pdf | Next.js [Source 1]  <br> TailwindCSS [Source 2] | Next.js [Source 2] | Airtable [Source 2] | Vapi AI, Gemini [Source 2] | Twilio API [Source 2] | Vercel [Source 2] | React Hooks (state management) [Source 2] |
+| s7_report_updated 1.pdf | React.js [Source 12]  <br> TypeScript [Source 12] | Node.js [Source 12]  <br> Express.js [Source 12] | MongoDB [Source 12] | Groq API (generates questions & test cases) [Source 11][Source 12] | Not specified in the retrieved documentation. | Not specified in the retrieved documentation. | Docker (containerisation) [Source 12]  <br> JPlag (plagiarism detection) [Source 12]  <br> Git & GitHub (version control) [Source 12] |
+| S8 REPORT UPDATED.pdf (Online STET Web Portal) | Not specified in the retrieved documentation. | Not specified in the retrieved documentation. | Not specified in the retrieved documentation. | Not specified in the retrieved documentation. | Not specified in the retrieved documentation. | Not specified in the retrieved documentation. | Pega low‑code platform (workflow automation, case management, UI design) [Source 21] |",False,False,True,0,0.4444,1.0,partially_grounded,4373,52514.03,pending,,
+EVAL_010,unsupported_information,Does the Agentic Customer Care Service use AES-256 encryption to protect customer records?,success,Not specified in the retrieved documentation.,True,True,True,,,,not_applicable,1831,7371.65,pending,,
+EVAL_011,cross_document_attribution,Does the Agentic Customer Care Service use Docker and JPlag for automated project evaluation?,error,,True,,,,,,,,4438.49,pending,,HTTP Error 502: Bad Gateway

@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-light: #eff6ff;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-heading: #0f172a;
+  --color-body: #334155;
+  --color-muted: #64748b;
+  --color-line: #e2e8f0;
+  --color-success: #059669;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+:root {
+  font-family: "Inter", system-ui, sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+/* =====================================
+   DocuDetect AI - Markdown Answer Styles
+   ===================================== */
+
+.answer-markdown {
+  color: #334155;
+  font-size: 0.875rem;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.answer-markdown > :first-child {
+  margin-top: 0;
+}
+
+.answer-markdown > :last-child {
+  margin-bottom: 0;
+}
+
+.answer-markdown p {
+  margin: 0.8rem 0;
+}
+
+.answer-markdown h1,
+.answer-markdown h2,
+.answer-markdown h3,
+.answer-markdown h4 {
+  color: #0f172a;
+  font-weight: 600;
+  line-height: 1.45;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.answer-markdown h1 {
+  font-size: 1.5rem;
+}
+
+.answer-markdown h2 {
+  font-size: 1.15rem;
+}
+
+.answer-markdown h3 {
+  font-size: 1rem;
+}
+
+.answer-markdown h4 {
+  font-size: 0.9rem;
+}
+
+.answer-markdown strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.answer-markdown ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 0.8rem 0;
+}
+
+.answer-markdown ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 0.8rem 0;
+}
+
+.answer-markdown li {
+  margin: 0.35rem 0;
+}
+
+.answer-markdown li > p {
+  margin: 0.3rem 0;
+}
+
+.answer-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.answer-markdown th {
+  padding: 0.8rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+  text-align: left;
+  font-weight: 600;
+}
+
+.answer-markdown td {
+  padding: 0.8rem;
+  border: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.answer-markdown tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.answer-markdown blockquote {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #2563eb;
+  background-color: #eff6ff;
+  color: #475569;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.answer-markdown blockquote p {
+  margin: 0;
+}
+
+.answer-markdown code {
+  padding: 0.15rem 0.35rem;
+  background-color: #f1f5f9;
+  border-radius: 0.25rem;
+  color: #1e40af;
+  font-size: 0.8em;
+  font-family: Consolas, monospace;
+}
+
+.answer-markdown pre {
+  overflow-x: auto;
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.65rem;
+  background-color: #f8fafc;
+}
+
+.answer-markdown pre code {
+  padding: 0;
+  background: transparent;
+  color: #334155;
+  font-size: 0.8rem;
+}
+
+.answer-markdown a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.answer-markdown hr {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 1.5rem 0;
+}
+
+.answer-markdown input[type="checkbox"] {
+  margin-right: 0.4rem;
+  accent-color: #2563eb;
+}

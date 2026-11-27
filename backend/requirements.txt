@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
+sentence-transformers
+chromadb
+groq
+python-dotenv
+rank-bm25
+tiktoken
+numpy
+torch

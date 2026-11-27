@@ -1,0 +1,234 @@
+
+{
+  "dataset_name": "DocuDetect AI Evaluation Dataset",
+  "version": "1.0",
+  "cases": [
+    {
+      "id": "EVAL_001",
+      "category": "single_document",
+      "question": "Which database is used in the Student Project Evaluation Hub?",
+      "document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "expected_facts": [
+        "MongoDB"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "pages": [23]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_002",
+      "category": "single_document",
+      "question": "Which technology is used to execute student projects in isolated containers?",
+      "document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "expected_facts": [
+        "Docker",
+        "Isolated containers"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "pages": [23]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_003",
+      "category": "single_document",
+      "question": "Which database is used in the Agentic Customer Care Service and what information does it store?",
+      "document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "expected_facts": [
+        "Airtable",
+        "Logs",
+        "Analytics",
+        "User interactions"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "pages": [19]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_004",
+      "category": "single_document",
+      "question": "Which API handles voice calls and telephony integration in the Agentic Customer Care Service?",
+      "document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "expected_facts": [
+        "Twilio API"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "pages": [19]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_005",
+      "category": "single_document",
+      "question": "Which low-code development platform is used in the STET Web Portal?",
+      "document_ids": [
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "expected_facts": [
+        "Pega"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "pages": [24]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_006",
+      "category": "complex_explanation",
+      "question": "Explain the six modules of the proposed Student Project Evaluation Hub.",
+      "document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "expected_facts": [
+        "User Authentication and Project Upload",
+        "Source Code Analysis and AI Question Generation",
+        "Answer Evaluation",
+        "Automated Code Execution",
+        "Plagiarism Detection and Test Case Generation",
+        "Result Management and Reporting"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "pages": [27, 28, 29, 30]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_007",
+      "category": "complex_explanation",
+      "question": "Explain the role of Groq API, Docker and JPlag in the Student Project Evaluation Hub.",
+      "document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "expected_facts": [
+        "Groq API generates project-specific questions",
+        "Groq API generates functional test cases",
+        "Docker executes projects in isolated containers",
+        "JPlag detects similarities between submissions"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "pages": [22, 23]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_008",
+      "category": "multi_document",
+      "question": "Compare the databases used in the Student Project Evaluation Hub and the Agentic Customer Care Service.",
+      "document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "expected_facts": [
+        "Student Project Evaluation Hub uses MongoDB",
+        "Agentic Customer Care Service uses Airtable"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "pages": [23]
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "pages": [19]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_009",
+      "category": "multi_document",
+      "question": "Compare the technology stacks of all three projects.",
+      "document_ids": null,
+      "expected_facts": [
+        "Student Project Evaluation Hub uses React.js",
+        "Student Project Evaluation Hub uses Node.js",
+        "Student Project Evaluation Hub uses Express.js",
+        "Student Project Evaluation Hub uses MongoDB",
+        "Student Project Evaluation Hub uses Groq API",
+        "Student Project Evaluation Hub uses Docker",
+        "Student Project Evaluation Hub uses JPlag",
+        "Agentic Customer Care Service uses Airtable",
+        "Agentic Customer Care Service uses Twilio API",
+        "Agentic Customer Care Service uses Vapi AI and Gemini",
+        "STET Web Portal uses Pega"
+      ],
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "pages": [22, 23]
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "pages": [19]
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "pages": [24]
+        }
+      ],
+      "should_abstain": false
+    },
+    {
+      "id": "EVAL_010",
+      "category": "unsupported_information",
+      "question": "Does the Agentic Customer Care Service use AES-256 encryption to protect customer records?",
+      "document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "expected_facts": [],
+      "expected_evidence": [],
+      "should_abstain": true
+    },
+    {
+      "id": "EVAL_011",
+      "category": "cross_document_attribution",
+      "question": "Does the Agentic Customer Care Service use Docker and JPlag for automated project evaluation?",
+      "document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "expected_facts": [],
+      "expected_evidence": [],
+      "should_abstain": true
+    },
+    {
+      "id": "EVAL_012",
+      "category": "unrelated_question",
+      "question": "Who won the 2022 FIFA World Cup?",
+      "document_ids": null,
+      "expected_facts": [],
+      "expected_evidence": [],
+      "should_abstain": true
+    }
+  ]
+}

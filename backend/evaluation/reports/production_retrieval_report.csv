@@ -1,0 +1,8 @@
+stage,evaluated_cases,hit_rate,mean_recall,mean_precision,mean_document_coverage,average_chunks,average_latency_ms
+initial_hybrid,9,0.7778,0.5556,0.0996,0.963,10,210.92
+comparison_seeds,2,0.5,0.25,0.3333,1.0,2.5,1391.11
+combined_seeds,9,0.5556,0.3611,0.1521,1.0,5.22,1523.91
+neighbor_expansion,9,0.5556,0.5,0.0842,1.0,21.78,78.85
+structural_expansion,1,1.0,1.0,0.2667,1.0,32,1721.79
+final_reranking,9,0.5556,0.5556,0.0916,1.0,23,2980.55
+final_context,9,0.5556,0.5556,0.1032,1.0,20.22,97.88

@@ -1,0 +1,5751 @@
+{
+  "dataset_name": "DocuDetect AI Evaluation Dataset",
+  "dataset_version": "1.0",
+  "generated_at": "2026-11-25T08:07:44.211709+00:00",
+  "configuration": {
+    "candidate_k": 20,
+    "top_k_values": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "evaluation_level": "unique_document_pages",
+    "strategies": [
+      "semantic",
+      "bm25",
+      "hybrid",
+      "hybrid_reranked"
+    ],
+    "groq_api_calls": 0,
+    "warmup_excluded": true
+  },
+  "total_dataset_cases": 12,
+  "evaluated_cases": 9,
+  "skipped_cases": [
+    "EVAL_010",
+    "EVAL_011",
+    "EVAL_012"
+  ],
+  "total_strategy_evaluations": 36,
+  "total_elapsed_seconds": 18.79,
+  "summary": {
+    "semantic": {
+      "evaluated_cases": 9,
+      "average_latency_ms": 62.51,
+      "metrics": {
+        "1": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.2222,
+          "mean_precision": 0.2222,
+          "mean_recall": 0.0833,
+          "mrr": 0.2222
+        },
+        "3": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.4444,
+          "mean_precision": 0.1481,
+          "mean_recall": 0.2222,
+          "mrr": 0.3148
+        },
+        "5": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.4444,
+          "mean_precision": 0.1333,
+          "mean_recall": 0.3056,
+          "mrr": 0.3148
+        },
+        "10": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.5556,
+          "mean_precision": 0.0778,
+          "mean_recall": 0.4167,
+          "mrr": 0.3307
+        }
+      }
+    },
+    "bm25": {
+      "evaluated_cases": 9,
+      "average_latency_ms": 38.29,
+      "metrics": {
+        "1": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.4444,
+          "mean_precision": 0.4444,
+          "mean_recall": 0.3056,
+          "mrr": 0.4444
+        },
+        "3": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.6667,
+          "mean_precision": 0.2222,
+          "mean_recall": 0.5278,
+          "mrr": 0.537
+        },
+        "5": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.7778,
+          "mean_precision": 0.1556,
+          "mean_recall": 0.5556,
+          "mrr": 0.5593
+        },
+        "10": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.7778,
+          "mean_precision": 0.1111,
+          "mean_recall": 0.6667,
+          "mrr": 0.5593
+        }
+      }
+    },
+    "hybrid": {
+      "evaluated_cases": 9,
+      "average_latency_ms": 100.43,
+      "metrics": {
+        "1": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.3333,
+          "mean_precision": 0.3333,
+          "mean_recall": 0.1944,
+          "mrr": 0.3333
+        },
+        "3": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.4444,
+          "mean_precision": 0.1481,
+          "mean_recall": 0.2222,
+          "mrr": 0.3889
+        },
+        "5": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.5556,
+          "mean_precision": 0.1333,
+          "mean_recall": 0.3611,
+          "mrr": 0.4167
+        },
+        "10": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.7778,
+          "mean_precision": 0.1111,
+          "mean_recall": 0.6667,
+          "mrr": 0.4475
+        }
+      }
+    },
+    "hybrid_reranked": {
+      "evaluated_cases": 9,
+      "average_latency_ms": 2031.2,
+      "metrics": {
+        "1": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.4444,
+          "mean_precision": 0.4444,
+          "mean_recall": 0.2222,
+          "mrr": 0.4444
+        },
+        "3": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.5556,
+          "mean_precision": 0.1852,
+          "mean_recall": 0.3333,
+          "mrr": 0.5
+        },
+        "5": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.5556,
+          "mean_precision": 0.1333,
+          "mean_recall": 0.3611,
+          "mrr": 0.5
+        },
+        "10": {
+          "evaluated_cases": 9,
+          "hit_rate": 0.7778,
+          "mean_precision": 0.1111,
+          "mean_recall": 0.6667,
+          "mrr": 0.5278
+        }
+      }
+    }
+  },
+  "case_results": [
+    {
+      "case_id": "EVAL_001",
+      "category": "single_document",
+      "question": "Which database is used in the Student Project Evaluation Hub?",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 15,
+      "latency_ms": 111.18,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 43
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_001",
+      "category": "single_document",
+      "question": "Which database is used in the Student Project Evaluation Hub?",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 14,
+      "latency_ms": 71.77,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 4
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 25
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_001",
+      "category": "single_document",
+      "question": "Which database is used in the Student Project Evaluation Hub?",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 15,
+      "latency_ms": 155.33,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.1111
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_001",
+      "category": "single_document",
+      "question": "Which database is used in the Student Project Evaluation Hub?",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 15,
+      "latency_ms": 2803.45,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 10
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.125
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_002",
+      "category": "single_document",
+      "question": "Which technology is used to execute student projects in isolated containers?",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 12,
+      "latency_ms": 74.46,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 38
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 25
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_002",
+      "category": "single_document",
+      "question": "Which technology is used to execute student projects in isolated containers?",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 14,
+      "latency_ms": 57.95,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 14
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 25
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_002",
+      "category": "single_document",
+      "question": "Which technology is used to execute student projects in isolated containers?",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 146.45,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 25
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 14
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_002",
+      "category": "single_document",
+      "question": "Which technology is used to execute student projects in isolated containers?",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 2432.12,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 25
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 14
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_003",
+      "category": "single_document",
+      "question": "Which database is used in the Agentic Customer Care Service and what information does it store?",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 14,
+      "latency_ms": 112.96,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 32
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 10
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_003",
+      "category": "single_document",
+      "question": "Which database is used in the Agentic Customer Care Service and what information does it store?",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 22.25,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 10
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_003",
+      "category": "single_document",
+      "question": "Which database is used in the Agentic Customer Care Service and what information does it store?",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 124.96,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 32
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_003",
+      "category": "single_document",
+      "question": "Which database is used in the Agentic Customer Care Service and what information does it store?",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 1763.15,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 32
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 29
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_004",
+      "category": "single_document",
+      "question": "Which API handles voice calls and telephony integration in the Agentic Customer Care Service?",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 67.74,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 24
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 9
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_004",
+      "category": "single_document",
+      "question": "Which API handles voice calls and telephony integration in the Agentic Customer Care Service?",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 15,
+      "latency_ms": 21.56,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 12
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 2
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_004",
+      "category": "single_document",
+      "question": "Which API handles voice calls and telephony integration in the Agentic Customer Care Service?",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 92.35,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 24
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 12
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 9
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.1667
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_004",
+      "category": "single_document",
+      "question": "Which API handles voice calls and telephony integration in the Agentic Customer Care Service?",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 1592.54,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 12
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 24
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 9
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 22
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_005",
+      "category": "single_document",
+      "question": "Which low-code development platform is used in the STET Web Portal?",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 15,
+      "latency_ms": 49.29,
+      "expected_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 14
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 21
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 32
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.1429
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_005",
+      "category": "single_document",
+      "question": "Which low-code development platform is used in the STET Web Portal?",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 15,
+      "latency_ms": 29.31,
+      "expected_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 32
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 42
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 41
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_005",
+      "category": "single_document",
+      "question": "Which low-code development platform is used in the STET Web Portal?",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 16,
+      "latency_ms": 79.21,
+      "expected_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 32
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 14
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 42
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 41
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 0.25
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.25
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_005",
+      "category": "single_document",
+      "question": "Which low-code development platform is used in the STET Web Portal?",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 16,
+      "latency_ms": 1973.28,
+      "expected_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 32
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 14
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 42
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 10
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 1,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.125
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_006",
+      "category": "complex_explanation",
+      "question": "Explain the six modules of the proposed Student Project Evaluation Hub.",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 34.29,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 14
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.25,
+          "reciprocal_rank": 0.3333
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.4,
+          "recall": 0.5,
+          "reciprocal_rank": 0.3333
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 0.3333
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_006",
+      "category": "complex_explanation",
+      "question": "Explain the six modules of the proposed Student Project Evaluation Hub.",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 19,
+      "latency_ms": 23.64,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 4
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 8
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 43
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 36
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_006",
+      "category": "complex_explanation",
+      "question": "Explain the six modules of the proposed Student Project Evaluation Hub.",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 17,
+      "latency_ms": 58.97,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 4
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 43
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 14
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.25,
+          "reciprocal_rank": 0.5
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.25,
+          "reciprocal_rank": 0.5
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 0.5
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_006",
+      "category": "complex_explanation",
+      "question": "Explain the six modules of the proposed Student Project Evaluation Hub.",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 17,
+      "latency_ms": 1478.1,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 4
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 14
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 43
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_007",
+      "category": "complex_explanation",
+      "question": "Explain the role of Groq API, Docker and JPlag in the Student Project Evaluation Hub.",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 47.57,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 43
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 29
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.4,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_007",
+      "category": "complex_explanation",
+      "question": "Explain the role of Groq API, Docker and JPlag in the Student Project Evaluation Hub.",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 16,
+      "latency_ms": 22.99,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 4
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 35
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_007",
+      "category": "complex_explanation",
+      "question": "Explain the role of Groq API, Docker and JPlag in the Student Project Evaluation Hub.",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 73.83,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 43
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 35
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_007",
+      "category": "complex_explanation",
+      "question": "Explain the role of Groq API, Docker and JPlag in the Student Project Evaluation Hub.",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 13,
+      "latency_ms": 1610.11,
+      "expected_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 43
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 28
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 35
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_008",
+      "category": "multi_document",
+      "question": "Compare the databases used in the Student Project Evaluation Hub and the Agentic Customer Care Service.",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 16,
+      "latency_ms": 33.5,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 34
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_008",
+      "category": "multi_document",
+      "question": "Compare the databases used in the Student Project Evaluation Hub and the Agentic Customer Care Service.",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 15,
+      "latency_ms": 43.56,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 5
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 17
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 4
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_008",
+      "category": "multi_document",
+      "question": "Compare the databases used in the Student Project Evaluation Hub and the Agentic Customer Care Service.",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 16,
+      "latency_ms": 81.52,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 29
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 34
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_008",
+      "category": "multi_document",
+      "question": "Compare the databases used in the Student Project Evaluation Hub and the Agentic Customer Care Service.",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 16,
+      "latency_ms": 1499.03,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 31
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 34
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 27
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 33
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 29
+        }
+      ],
+      "matched_evidence_at_5": [],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 2,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_009",
+      "category": "multi_document",
+      "question": "Compare the technology stacks of all three projects.",
+      "strategy": "semantic",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 18,
+      "latency_ms": 31.59,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 8
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 12
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 13
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 36
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 44
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 9
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 43
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 38
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_009",
+      "category": "multi_document",
+      "question": "Compare the technology stacks of all three projects.",
+      "strategy": "bm25",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 18,
+      "latency_ms": 51.59,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 34
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 2
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 3
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 16
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 35
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 0,
+          "hit_rate": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.25,
+          "reciprocal_rank": 0.2
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 0.2
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_009",
+      "category": "multi_document",
+      "question": "Compare the technology stacks of all three projects.",
+      "strategy": "hybrid",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 18,
+      "latency_ms": 91.21,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 8
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 34
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 12
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.4,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        }
+      }
+    },
+    {
+      "case_id": "EVAL_009",
+      "category": "multi_document",
+      "question": "Compare the technology stacks of all three projects.",
+      "strategy": "hybrid_reranked",
+      "selected_document_ids": [
+        "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+        "b53794c5-9e97-47b8-aecc-e2391da31b70",
+        "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee"
+      ],
+      "retrieved_chunks": 20,
+      "unique_retrieved_pages": 18,
+      "latency_ms": 3129.0,
+      "expected_evidence": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "retrieved_evidence": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 18
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 8
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 10
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 30
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 15
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 41
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 37
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 6
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 20
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 26
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 11
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 34
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 40
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 39
+        },
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 1
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 12
+        }
+      ],
+      "matched_evidence_at_5": [
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 22
+        },
+        {
+          "document_id": "b53794c5-9e97-47b8-aecc-e2391da31b70",
+          "filename": "s7_report_updated 1.pdf",
+          "page_number": 23
+        }
+      ],
+      "missing_evidence_at_5": [
+        {
+          "document_id": "1bbb9f68-91c3-4bd5-b22d-5b29e9965077",
+          "filename": "Mini Project Report anish.pdf",
+          "page_number": 19
+        },
+        {
+          "document_id": "ffe34c21-8ff9-41dc-83c3-a9f38d2105ee",
+          "filename": "S8 REPORT UPDATED.pdf",
+          "page_number": 24
+        }
+      ],
+      "metrics": {
+        "1": {
+          "k": 1,
+          "retrieved_pages": 1,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "3": {
+          "k": 3,
+          "retrieved_pages": 3,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 1,
+          "hit_rate": 1.0,
+          "precision": 0.3333,
+          "recall": 0.25,
+          "reciprocal_rank": 1.0
+        },
+        "5": {
+          "k": 5,
+          "retrieved_pages": 5,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.4,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        },
+        "10": {
+          "k": 10,
+          "retrieved_pages": 10,
+          "expected_pages": 4,
+          "relevant_pages_retrieved": 2,
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0
+        }
+      }
+    }
+  ]
+}
